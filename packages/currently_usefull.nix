@@ -19,4 +19,5 @@ with pkgs; [
   proton-vpn
   docker
   cargo
+  texliveFull
 ]
