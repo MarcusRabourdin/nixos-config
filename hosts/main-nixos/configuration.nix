@@ -28,7 +28,7 @@
     hostName = "main-nixos";
     networkmanager.enable = true;
     nftables.enable = true;
-    firewall.allowedTCPPorts = [ 5147 ];
+    firewall.allowedTCPPorts = [ 5147 5148 ];
     firewall.checkReversePath = "loose";
   };
   # Configure network proxy if necessary
