@@ -28,7 +28,7 @@
     hostName = "main-nixos";
     networkmanager.enable = true;
     nftables.enable = true;
-    firewall.allowedTCPPorts = [ 5147 5148 ];
+    firewall.allowedTCPPorts = [ 5147 5148 5900 ];
     firewall.checkReversePath = "loose";
   };
   # Configure network proxy if necessary
@@ -133,6 +133,7 @@
     # vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
     wget
     vim
+    x11vnc
   ];
 
   # Needed so zsh completion files installed by system packages are found.
