@@ -20,4 +20,5 @@ with pkgs; [
   docker
   cargo
   texliveFull
+  vscode
 ]
